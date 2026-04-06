@@ -17,6 +17,7 @@ export default function ProductItem({ product, onEdit, onDelete }) {
                     <div>
                         <div className="productPrice">{product.price.toLocaleString('ru-RU')} ₽</div>
                         <div className="productStock">На складе: {product.stock} шт.</div>
+                        <div className="productStock" style={{ opacity: 0.4, fontSize: '10px', marginTop: '2px' }}>ID: {product.id}</div>
                     </div>
                     <div className="productActions">
                         <button className="btn" onClick={() => onEdit(product)}>✏️</button>
